@@ -86,10 +86,10 @@ button:hover {
   border-color: rgb(0, 0, 0, 0);
 }
 
-button:focus,
+/* button:focus,
 button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
-}
+} */
 
 @media (prefers-color-scheme: light) {
   :root {

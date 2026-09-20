@@ -13,12 +13,12 @@ export default function Projects() {
         <Header />
         <h1 className="text-white font-[Baumans] my-20">Projects</h1>
         <div className="flex flex-col align-center gap-10">
-          <button onClick={() => window.open("https://github.com/TRIPLEBARREL/penfriends")} className="bg-linear-to-t from-gray-200 to-gray-300 hover:bg-linear-to-t hover:from-gray-700 hover:to-gray-600 w-4/8 min-h-30 outline-4 rounded-full outline-white outline- m-auto text-black justify-center flex flex-col">
+          <button className="bg-linear-to-t from-gray-200 to-gray-300 hover:bg-linear-to-t hover:from-gray-700 hover:to-gray-600 w-4/8 min-h-30 outline-4 rounded-full outline-white outline- m-auto text-black justify-center flex flex-col">
             {false && <h2 className="font-[BioRhyme]">PENFRIENDS</h2>}
             <h2 className="font-black">PENFRIENDS</h2>
             <h3>Unfinished discreet messaging project (Privated)</h3>
           </button>
-          <button onClick={() => window.open("https://github.com/TRACSLab-UNSW/Project_Flying_Car")} className="bg-linear-to-t from-gray-200 to-gray-300 hover:bg-linear-to-t hover:from-gray-700 hover:to-gray-600 w-4/8 min-h-30 outline-4 rounded-full outline-white outline- m-auto text-white justify-center flex flex-col">
+          <button className="bg-linear-to-t from-gray-200 to-gray-300 hover:bg-linear-to-t hover:from-gray-700 hover:to-gray-600 w-4/8 min-h-30 outline-4 rounded-full outline-white outline- m-auto text-white justify-center flex flex-col">
             <h2 className="font-black">Flying Car Simulator</h2>
             <h3 className="font-black">Vertically Integrated Project (VIP) I contributed to in 2025 for university (Privated)</h3>
           </button>
